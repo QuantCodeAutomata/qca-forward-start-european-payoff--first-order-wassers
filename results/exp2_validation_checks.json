@@ -1,0 +1,14 @@
+{
+  "BS": {
+    "martingale_reduces_sensitivity": true,
+    "m1_reduces_sensitivity": true,
+    "vega_close_to_m1": true
+  },
+  "Bachelier": {
+    "ad_m1_flat": false,
+    "ad_M_m1_flat": false,
+    "martingale_reduces_sensitivity": true,
+    "m1_reduces_sensitivity": true,
+    "vega_close_to_m1": false
+  }
+}

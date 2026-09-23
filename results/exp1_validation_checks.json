@@ -1,0 +1,28 @@
+{
+  "BS": {
+    "bs_std_decreasing": true,
+    "bs_ad_decreasing": true,
+    "bs_ad_M_decreasing": true,
+    "ad_M_smaller_than_classical": true,
+    "hedging_reduces_sensitivity": true,
+    "std_ge_adapted": true,
+    "adapted_ge_m1": true,
+    "m1_ge_M": true,
+    "M_non_negative": true,
+    "p_mc_cf_close": true,
+    "S_std_mc_cf_close": true
+  },
+  "Bachelier": {
+    "bachelier_std_flat": true,
+    "bachelier_ad_flat": true,
+    "bachelier_ad_M_flat": true,
+    "ad_M_smaller_than_classical": true,
+    "hedging_reduces_sensitivity": true,
+    "std_ge_adapted": true,
+    "adapted_ge_m1": true,
+    "m1_ge_M": true,
+    "M_non_negative": true,
+    "p_mc_cf_close": true,
+    "S_std_mc_cf_close": true
+  }
+}
